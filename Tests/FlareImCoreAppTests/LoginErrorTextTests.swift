@@ -1,5 +1,5 @@
 import XCTest
-@testable import FlareImApp
+@testable import FlareImCoreApp
 
 /// 网关拒掉 token 时核心报的是一长串传输层错误；登录页要换成「核对签名密钥」。
 /// 判据与 web kit / Android / Flutter 一致。

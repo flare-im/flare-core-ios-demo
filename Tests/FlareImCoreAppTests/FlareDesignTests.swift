@@ -1,7 +1,7 @@
 import FlareIMUI
 import SwiftUI
 import XCTest
-@testable import FlareImApp
+@testable import FlareImCoreApp
 
 #if canImport(AppKit)
 import AppKit

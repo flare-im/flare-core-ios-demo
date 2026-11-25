@@ -1,6 +1,6 @@
 import FlareIMUI
 import XCTest
-@testable import FlareImApp
+@testable import FlareImCoreApp
 
 final class KitStringsTests: XCTestCase {
     func testLocaleUsesCompleteKitPresetWithAppWording() {

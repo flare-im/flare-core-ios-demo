@@ -2,7 +2,7 @@ import FlareIMUI
 import FlarePlatformUpdate
 import SwiftUI
 
-public struct FlareImRootView: View {
+public struct FlareImCoreRootView: View {
     /// 进程级的组合根：应用代理在启动时已经取了它（恢复会话、接上推送），这里只用，不另建。
     @ObservedObject private var store = FlareAppStore.shared
     /// Toasts and confirmations for the whole app (kit `FlareFeedback`): saving media, clearing the cache.

@@ -1,5 +1,5 @@
 import XCTest
-@testable import FlareImApp
+@testable import FlareImCoreApp
 
 /// 用**服务端签好的 token** 连真实网关，跑通登录并确认连接建立。
 ///

@@ -1,7 +1,7 @@
 import FlareIMUI
 import UniformTypeIdentifiers
 import XCTest
-@testable import FlareImApp
+@testable import FlareImCoreApp
 
 /// Layer 5（spec/platform-contract.json）宿主侧：声明的能力必须等于真正能执行的操作，
 /// accept 列表必须映射成 iOS 的内容类型，取消/空选择只能是 CANCELLED。

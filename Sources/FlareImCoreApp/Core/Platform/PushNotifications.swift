@@ -39,9 +39,9 @@ final class PushNotifications: ObservableObject {
     /// 通知扩展与后台刷新：App Group、扩展、后台刷新标识与 `project.yml` 一致（应用包名前加 `group.`、后加 `.refresh`）。
     /// 后台刷新任务在 `launch()` 里随模块启动登记，必须赶在启动返回之前。
     nonisolated static let configuration = PlatformPushConfiguration(
-        appGroupIdentifier: "group.com.flare.im.example.app",
+        appGroupIdentifier: "group.com.flare.im.core.example.app",
         hasNotificationServiceExtension: true,
-        backgroundRefreshTaskIdentifier: "com.flare.im.example.app.refresh"
+        backgroundRefreshTaskIdentifier: "com.flare.im.core.example.app.refresh"
     )
     /// 接上宿主的账号（租户/用户）；引导只对已登录的账号显示。
     @Published private var account: String?

@@ -1,5 +1,5 @@
 import XCTest
-@testable import FlareImApp
+@testable import FlareImCoreApp
 
 /// 客户端不再本地签发接入 token（那等于把签名密钥打进 App）。
 /// SDK 托管：init 只交 `"auth": {}`，核心在当前接入点的 Core API 上签发与换新，login 不传 token；
@@ -30,7 +30,7 @@ final class SdkManagedTokenTests: XCTestCase {
     func testNoLocalMintingSurfacesRemain() throws {
         let root = URL(fileURLWithPath: #filePath)
             .deletingLastPathComponent().deletingLastPathComponent().deletingLastPathComponent()
-        for rel in ["Sources/FlareImApp/Core/Session/AppSession.swift", "Sources/FlareImApp/Core/Domain/AppModels.swift", "Sources/FlareImApp/Features/Auth/LoginView.swift"] {
+        for rel in ["Sources/FlareImCoreApp/Core/Session/AppSession.swift", "Sources/FlareImCoreApp/Core/Domain/AppModels.swift", "Sources/FlareImCoreApp/Features/Auth/LoginView.swift"] {
             let src = try String(contentsOf: root.appendingPathComponent(rel), encoding: .utf8)
             XCTAssertFalse(src.contains("generateCoreToken"), rel)
             XCTAssertFalse(src.contains("tokenSecret"), rel)

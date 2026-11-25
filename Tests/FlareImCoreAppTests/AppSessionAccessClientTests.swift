@@ -1,7 +1,7 @@
 import FlareCoreAppleSDK
 import Foundation
 import XCTest
-@testable import FlareImApp
+@testable import FlareImCoreApp
 
 /// Answers every call with an empty object.
 private final class AnsweringBridge: NativeBridgeProtocol, @unchecked Sendable {

@@ -2,9 +2,9 @@ import FlareCoreAppleSDK
 import FlareIMUI
 import Foundation
 import XCTest
-@testable import FlareImApp
+@testable import FlareImCoreApp
 
-final class FlareImAppTests: XCTestCase {
+final class FlareImCoreAppTests: XCTestCase {
     func testConversationFilterTitlesAreStable() {
         // Titles now resolve through the String Catalog; under `swift test` the
         // catalog lives in the runner bundle (not Bundle.main), so localized

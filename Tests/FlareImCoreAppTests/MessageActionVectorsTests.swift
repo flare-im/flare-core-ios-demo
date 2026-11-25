@@ -1,5 +1,5 @@
 import XCTest
-@testable import FlareImApp
+@testable import FlareImCoreApp
 
 /// iOS 的送达状态必须与**核心**逐位一致。动作可用性不用对：iOS 直接问核心要答案。
 ///
@@ -29,7 +29,7 @@ final class MessageActionVectorsTests: XCTestCase {
 
     func testDeliveryStateMatchesCoreVectors() throws {
         let root = URL(fileURLWithPath: #filePath)
-            .deletingLastPathComponent()   // FlareImAppTests
+            .deletingLastPathComponent()   // FlareImCoreAppTests
             .deletingLastPathComponent()   // Tests
             .deletingLastPathComponent()   // flare-core-ios-app
             .deletingLastPathComponent()   // examples

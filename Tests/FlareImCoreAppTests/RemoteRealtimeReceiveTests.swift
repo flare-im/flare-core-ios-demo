@@ -1,5 +1,5 @@
 import XCTest
-@testable import FlareImApp
+@testable import FlareImCoreApp
 
 /// iOS 作为**接收端**：另一端发的消息必须经 Apple SDK 的事件通道到达。
 ///

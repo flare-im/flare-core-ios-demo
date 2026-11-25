@@ -2,7 +2,7 @@ import FlareCoreAppleSDK
 import FlareIMUI
 import Foundation
 import XCTest
-@testable import FlareImApp
+@testable import FlareImCoreApp
 
 /// Save to device, the download location and the picture cache (MediaSaving.swift), plus the settings view
 /// model and session wiring around them. Under `swift test` the String Catalog lives in the runner bundle, so

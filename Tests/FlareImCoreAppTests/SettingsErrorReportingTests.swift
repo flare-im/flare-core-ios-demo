@@ -15,7 +15,7 @@ final class SettingsErrorReportingTests: XCTestCase {
                 .deletingLastPathComponent()
             return try String(
                 contentsOf: root.appendingPathComponent(
-                    "Sources/FlareImApp/Features/Settings/SettingsViewModel.swift"
+                    "Sources/FlareImCoreApp/Features/Settings/SettingsViewModel.swift"
                 ),
                 encoding: .utf8
             )

@@ -1,7 +1,7 @@
 import FlareCoreAppleSDK
 import FlareIMUI
 import XCTest
-@testable import FlareImApp
+@testable import FlareImCoreApp
 
 /// The access configuration a build starts the SDK with (``AppEndpoints``), and how the SDK's connection status reaches
 /// the kit notice.

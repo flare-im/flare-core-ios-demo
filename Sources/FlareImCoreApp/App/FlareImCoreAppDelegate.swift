@@ -8,8 +8,8 @@ import UIKit
 /// 被后台刷新或静默推送冷启动起来的进程没有界面：保存的会话在这里恢复（进程里唯一的 ``FlareAppStore``），推送宿主
 /// 随之接上，不等界面。界面之后用的是同一个组合根、同一个客户端。
 ///
-/// 运行器用 `@UIApplicationDelegateAdaptor(FlareImAppDelegate.self)` 装上它。
-public final class FlareImAppDelegate: NSObject, UIApplicationDelegate {
+/// 运行器用 `@UIApplicationDelegateAdaptor(FlareImCoreAppDelegate.self)` 装上它。
+public final class FlareImCoreAppDelegate: NSObject, UIApplicationDelegate {
     /// 静默推送到达时等启动那次会话恢复的上限。系统给静默推送约 30 秒，推送模块自己要用掉宿主调用的 3 秒、
     /// 唤醒的 20 秒与重新托管的 3.5 秒，这里只能再多等这么一点。
     static let remoteMessageResumeWaitMs: UInt64 = 2_000
